@@ -20,14 +20,11 @@ typedef struct {
     int **cell;
 } Matrix;
 
-/* I/O */
 Problem load_problem(const char *filename);
 void save_answer(const char *filename, Matrix *mat);
 
-/* solver */
 Matrix solve_problem(Problem *p);
 
-/* utility */
 Matrix init_matrix(int n, int m);
 void free_matrix(Matrix *mat);
 
